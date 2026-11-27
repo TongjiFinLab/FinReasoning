@@ -4,9 +4,7 @@
 
 <div align="center">
 
-[![Paper arXiv](https://img.shields.io/badge/Paper-arXiv-red.svg?style=plastic)](https://arxiv.org/abs/2603.19254)
-
-![license](https://img.shields.io/badge/License-Apache--2.0-blue.svg)
+[![Paper arXiv](https://img.shields.io/badge/Paper-arXiv-red.svg?style=plastic)](https://arxiv.org/abs/2603.19254) ![license](https://img.shields.io/badge/License-Apache--2.0-blue.svg)
 
 [简体中文](README-CN.md)
 
